@@ -18,7 +18,8 @@ public static class ServiceCollectionExtensions
             "Logs");
 
         Directory.CreateDirectory(logPath);
-        services.AddSingleton<IAppLogger>(provider => new AppLogger(logPath));
+        // Use Async version
+        services.AddSingleton<IAppLogger>(provider => new AppLoggerAsync(logPath));
 
         return services;
     }
