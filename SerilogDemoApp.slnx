@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="SerilogDemo.API/SerilogDemo.API.csproj" />
+  <Project Path="SerilogDemo.Application/SerilogDemo.Application.csproj" />
+  <Project Path="SerilogDemo.Domain/SerilogDemo.Domain.csproj" />
+  <Project Path="SerilogDemo.Infrastructure/SerilogDemo.Infrastructure.csproj" />
+</Solution>
