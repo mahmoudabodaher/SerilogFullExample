@@ -25,19 +25,19 @@ public class RequestLoggingMiddleware
 
         try
         {
-            await LogRequest(context, requestId);
+         //   await LogRequest(context, requestId);
             await _next(context);
-            stopwatch.Stop();
+          //  stopwatch.Stop();
 
-            _logger.LogReceivedRequest(
-                $"Request completed - {context.Request.Method} {context.Request.Path}",
-                nameof(RequestLoggingMiddleware),
-                new
-                {
-                    RequestId = requestId,
-                    StatusCode = context.Response.StatusCode,
-                    DurationMs = stopwatch.ElapsedMilliseconds
-                });
+            //_logger.LogReceivedRequest(
+            //    $"Request completed - {context.Request.Method} {context.Request.Path}",
+            //    nameof(RequestLoggingMiddleware),
+            //    new
+            //    {
+            //        RequestId = requestId,
+            //        StatusCode = context.Response.StatusCode,
+            //        DurationMs = stopwatch.ElapsedMilliseconds
+            //    });
         }
         catch (Exception ex)
         {

@@ -32,14 +32,14 @@ namespace SerilogDemo.API
             app.UseAuthorization();
             app.MapControllers();
 
-            // Log startup
-            var logger = app.Services.GetRequiredService<SerilogDemo.Domain.Interfaces.IAppLogger>();
-            logger.LogTracker("Application started", "Program.Main");
+            //Log startup
+            //var logger = app.Services.GetRequiredService<SerilogDemo.Domain.Interfaces.IAppLogger>();
+            //logger.LogTracker("Application started", "Program.Main");
 
-            Console.WriteLine("=========================================");
-            Console.WriteLine("SERILOG DEMO API STARTED");
-            Console.WriteLine("Swagger: http://localhost:5000");
-            Console.WriteLine("=========================================");
+            //Console.WriteLine("=========================================");
+            //Console.WriteLine("SERILOG DEMO API STARTED");
+            //Console.WriteLine("Swagger: http://localhost:5000");
+            //Console.WriteLine("=========================================");
 
             app.Run();
         }
